@@ -1,10 +1,10 @@
-# 32-bit RISC-V Processor (Verilog)
+# 4-bit RISC-V Processor (Verilog)
 
 ## Overview
-This project implements a 32-bit single-cycle RISC-V processor using Verilog HDL. It was developed for functional simulation in Xilinx Vivado and demonstrates the basic execution of RISC-V instructions.
+This project implements a 4-bit single-cycle RISC-V processor using Verilog HDL. It was developed for functional simulation in Xilinx Vivado and demonstrates the basic execution of RISC-V instructions.
 
 ## Features
-- 32-bit RISC-V architecture
+- 4-bit RISC-V architecture
 - Single-cycle processor design
 - Verilog HDL implementation
 - Functional simulation using Xilinx Vivado
